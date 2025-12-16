@@ -1,11 +1,6 @@
 const { orm } = require("../db");
 const { DataTypes } = require("sequelize");
 
-// Friends schema:
-// username (PK, text)
-// password (text, not null)
-// firstName (text, not null)
-// lastName (text, not null)
 const Friend = orm.define("friends", {
     username: {
         type: DataTypes.TEXT,
@@ -27,5 +22,3 @@ const Friend = orm.define("friends", {
 });
 
 module.exports = Friend;
-
-

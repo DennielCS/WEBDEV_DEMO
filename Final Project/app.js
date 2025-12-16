@@ -10,6 +10,6 @@ connectDB();
 // Friends endpoints (mounted at root so paths are exactly /friends/...)
 app.use("/", friendsRouter);
 
-app.listen(3003, () => {
-    console.log("Friends API is running on port 3003...");  
+app.listen(3000, () => {
+    console.log("Friends API is running on port 3000...");  
 });

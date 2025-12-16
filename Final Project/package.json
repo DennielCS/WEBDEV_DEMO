@@ -1,13 +1,13 @@
 {
-  "name": "v3",
+  "name": "final-project",
   "version": "1.0.0",
-  "description": "Student API v3",
-  "main": "index.js",
+  "description": "Friends API",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "Denniel Enraca",
+  "author": "Group 5",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
