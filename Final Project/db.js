@@ -1,7 +1,6 @@
 const { Sequelize } = require('sequelize');
 const orm = new Sequelize({
     dialect: 'sqlite',
-    // Updated DB file for friends feature
     storage: "./FriendsDB.db"
 });
 

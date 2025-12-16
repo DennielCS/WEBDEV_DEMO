@@ -7,7 +7,6 @@ app.use(express.json());
 
 connectDB();
 
-// Friends endpoints (mounted at root so paths are exactly /friends/...)
 app.use("/", friendsRouter);
 
 app.listen(3000, () => {
